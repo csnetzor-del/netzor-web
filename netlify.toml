@@ -1,3 +1,5 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
 # If Netlify still runs the Next.js plugin, set Base directory to "netlify-proxy" in the UI.
 # See docs/STEP4-HOSTINGER-NETLIFY-RENDER.md
 
@@ -7,10 +9,6 @@
 
 [build.environment]
   NETLIFY_NEXT_PLUGIN_SKIP = "true"
-
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
-  enabled = false
 
 [[redirects]]
   from = "/*"
